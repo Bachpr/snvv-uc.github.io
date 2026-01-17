@@ -19,6 +19,8 @@ const personalMessage = document.getElementById('personalMessage');
 
 // Đặt ngày sinh nhật mặc định là 18 tháng 1
 const defaultBirthday = '2026-01-18';
+// Để test: đổi thành ngày hôm nay nếu cần
+// const defaultBirthday = '2026-01-17';
 let birthdayDate = localStorage.getItem('birthdayDate') || defaultBirthday;
 let birthdayName = localStorage.getItem('birthdayName') || 'Châu cute 🐧';
 let birthdayCustomMessage = localStorage.getItem('birthdayCustomMessage') || 'Bn chúc Châu sinh nhật vui vẻ nha nhớ kèo mỳ cay Châu bao nhá :))\n\nThời gian đã thoắt thoải trôi đưa rồi thế nên ae mình hãy tạo ra những dấu ấn đặc biệt cho đời nha, hãy làm chính mình đừng để lạc mất cái tôi trong cuộc sống muôn màu này, hãy tốt lên mỗi ngày nha.\n\nT chúc Châu cao lên 🐧 học giỏi và hãy nhớ giữ liên lạc dù đã trải qua và đừng làm mất dấu ấn của mình trong cuộc sống nha.\n\nHãy tin tưởng vào cuộc đời mình và sẵn sàng đối mặt với thử thách trong cuộc sống muôn vàn trạng này nha.\n\nFrom kèo mỳ cay 🐧';
